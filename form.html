@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h2>Activity 1 — Student Dashboard</h2>
+  <div class="container">
+    <div class="form-stats">
+      <form id="studentForm" autocomplete="off">
+        <h3>Add / Edit Student</h3>
+        <input type="text" id="name" placeholder="Full Name *" required>
+        <input type="email" id="email" placeholder="Email *" required>
+        <input type="text" id="phone" placeholder="Phone">
+        <input type="date" id="dob" placeholder="Date of Birth">
+        <input type="number" id="html" placeholder="HTML *" required>
+        <input type="number" id="css" placeholder="CSS *" required>
+        <input type="number" id="js" placeholder="JavaScript *" required>
+        <input type="file" id="avatar" accept="image/*">
+        <div id="avatarPreview"></div>
+        <button type="submit" id="saveBtn">Save</button>
+        <button type="reset" id="resetBtn">Reset</button>
+      </form>
+      <div id="classStats">
+        <h3>Class Stats</h3>
+        <div>Total Students: <span id="totalStudents">0</span></div>
+        <div>Class Average: <span id="classAvg">0</span></div>
+        <div>Top Scorer: <span id="topScorer">-</span></div>
+        <div>Passing (≥ 60): <span id="passingCount">0</span></div>
+      </div>
+    </div>
+    <div class="list-panel">
+      <div class="actions-panel">
+        <button id="showAllBtn">Show All</button>
+        <button id="showPassingBtn">Show Passing</button>
+        <button id="showFailingBtn">Show Failing</button>
+        <button id="exportJSONBtn">Export JSON</button>
+        <input type="text" id="searchInput" placeholder="Search name/email">
+      </div>
+      <table id="studentsTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>HTML</th>
+            <th>CSS</th>
+            <th>JS</th>
+            <th>Total</th>
+            <th>Avg</th>
+            <th>Grade</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Students will be populated here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

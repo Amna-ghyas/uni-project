@@ -1,0 +1,131 @@
+/* === Overall Page Setup === */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #f4f4f4, #e6e9ef);
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+/* === Container === */
+.container {
+  width: 85%;
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+/* === Headings === */
+h1 {
+  color: #1e2a38;
+  text-align: center;
+  border-bottom: 2px solid #4169e1;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+h2 {
+  color: #2f4f6f;
+  margin-bottom: 15px;
+}
+
+/* === Paragraphs === */
+p {
+  color: #444;
+  font-weight: 500;
+}
+
+/* === Cards === */
+.card {
+  background: #f9f9f9;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* === Inputs === */
+label {
+  color: #2f4f6f;
+  font-weight: 600;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background-color: #fefefe;
+  color: #333;
+  font-size: 15px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4169e1;
+  box-shadow: 0 0 5px rgba(65,105,225,0.3);
+}
+
+/* === Buttons === */
+button {
+  background-color: #4169e1; /* royal blue */
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #2f52b5;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* === Interactive Elements === */
+#greet {
+  color: #1e2a38;
+  font-weight: 600;
+  transition: color 0.4s ease;
+}
+
+#display {
+  color: #2f4f6f;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* === Extra Spacing for Buttons Group === */
+.buttons {
+  margin: 15px 0;
+}
+
+/* === Responsive Design === */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  input {
+    width: 95%;
+  }
+}

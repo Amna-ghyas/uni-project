@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="shortcut icon" href="crochet.jpg" type="image/x-icon">
+    <title>Amna Ghyas</title>
+  <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>Amna Ghyas</h1>
+    
+    <p>My <b>hobby is crocheting</b> because it helps me relax and be creative.
+
+I enjoy making colorful designs with yarn in my free time.
+
+Crocheting is not only fun but also gives me handmade items I can use or gift.</p>
+<div class="image-box">  
+<img src="crochet.jpg" height="400" width="500"></div><br>  
+<label>Click this Link to Visit our Channel</label>
+<a href="https://www.youtube.com/watch?v=Ga4uOa7_Dv8">CROCHET</a>
+<ul>
+ <li >Crochet</li>
+ <li>Badminton</li>
+ <li>Karate</li>
+</ul>
+    <ol>
+        <li>cooking </li>
+        <li>reading</li>
+        <li>writing</li>
+        <li>shooting</li>
+    </ol>
+    <div class="pen-box">
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Section</th>
+        </tr>
+
+            <tr>
+                <td>Amna</td>
+                 <td>Criminology</td>
+                  <td>C</td>
+            </tr>
+             <tr>
+                <td>Fatima</td>
+                 <td>Criminology</td>
+                  <td>C</td>
+            </tr>
+            <tr>
+                <td>Ramean</td>
+                 <td>Criminology</td>
+                  <td>C</td>
+            </tr>
+            <tr>
+                <td>Babar</td>
+                 <td>Criminology</td>
+                  <td>C</td>
+            </tr>
+    </table>
+    </div>
+    <form >
+        <input type="text" placeholder=""><br>
+        <input type="password" placeholder="Enter Your Password"><br>
+        <input type="number" placeholder="Enter Any Number"><br>
+        <input type="email" placeholder="Enter Your Email"><br>
+        <input type="tel" placeholder="Enter Phone Number"><br>
+        <input type="url" placeholder="Enter Url"><br>
+        <input type="search" placeholder="Search"><br>
+        <input type="date" placeholder="Enter Date"><br>
+        <input type="time" placeholder="Enter Time"><br>
+        <input type="datetime-local" placeholder="Local Time"><br>
+        <input type="radio">Female
+        <input type="radio">Male<br>
+        <input type="checkbox">Single
+        <input type="checkbox">Married<br>
+        <input type="range"><br>
+
+    </form>
+    <!--DOM-->
+      <h1 id="title">My JS</h1>
+  <button onclick="changeText()">Click Here</button>
+
+  <br><br> <!-- some space between heading section and image section -->
+
+  <img id="img" src="crochet.jpg" alt="crochet" height="600" width="1050">
+  <br>
+  <button onclick="changeImage()">Change Image</button>
+
+  <script>
+    function changeText() {
+      document.getElementById("title").textContent = "Welcome to JavaScript!";
+    }
+
+    function changeImage() {
+      document.getElementById("img").src = "pic.jpg";
+    }
+<!--DOM BY TAG-->
+const element = document.getElementsByTagName("p");
+console.log("element:",element[0].innerHTML);
+console.log("element:",element[1].innerHTML);
+const paras = document.getElementsByTagName("p");
+
+for (let i = 0; i < paras.length; i++) {
+  paras[i].innerHTML = "bye world";
+}
+
+  </script>
+</body>
+</html>

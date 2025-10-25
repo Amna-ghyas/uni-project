@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Events and EventListeners</title>
+  <link rel="stylesheet" href="event.css">
+</head>
+<body>
+  <h1>JavaScript Events and Event Listeners</h1>
+
+  <div class="box">
+    <h2>Click Event</h2>
+    <button onclick="clickEvent()">Click Me</button>
+  </div>
+
+  <div class="box">
+    <h2>Mouse Over Event</h2>
+    <p id="hover" onmouseover="mouseOver()">Hover Over This Text</p>
+  </div>
+
+  <div class="box">
+    <h2>Mouse Out Event</h2>
+    <p id="out" onmouseout="mouseOut()">Move Mouse Away</p>
+  </div>
+
+  <div class="box">
+    <h2>Keydown Event</h2>
+    <input type="text" id="keyInput" onkeydown="keyDownEvent()" placeholder="Press any key">
+  </div>
+
+  <div class="box">
+    <h2>Double Click Event</h2>
+    <button ondblclick="doubleClickEvent()">Double Click Me</button>
+  </div>
+
+  <div class="box">
+    <h2>Change Event</h2>
+    <select id="colorSelect" onchange="changeEvent()">
+      <option value="">Select a Color</option>
+      <option value="Red">Red</option>
+      <option value="Blue">Blue</option>
+      <option value="Green">Green</option>
+    </select>
+  </div>
+
+  <div class="box">
+    <h2>Submit Event with Event Listener</h2>
+    <form id="myForm">
+      <input type="text" id="name" placeholder="Enter your name">
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <div class="box">
+    <h2>Mouse Move Event</h2>
+    <div id="moveArea">Move your mouse here!</div>
+  </div>
+
+  <div class="box">
+    <h2>Focus Event</h2>
+    <input type="text" id="focusInput" onfocus="focusEvent()" placeholder="Click inside here">
+  </div>
+
+  <div class="box">
+    <h2>Blur Event</h2>
+    <input type="text" id="blurInput" onblur="blurEvent()" placeholder="Click then click outside">
+  </div>
+
+  <script src="event.js"></script>
+</body>
+</html>
